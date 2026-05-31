@@ -97,7 +97,5 @@ void loadStaffFile(
                 position
             );
         }
-    }
-
     fclose(fp);
 }
